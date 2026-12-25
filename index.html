@@ -1571,6 +1571,53 @@
         <h2>Join 10,000+ Alpha Men</h2>
         <p>Get exclusive drops, style guides &amp; first access to new collections</p>
 
+        <style>
+          #hubspot-newsletter-form,
+          #hubspot-newsletter-form .alpha-hs-form,
+          #hubspot-newsletter-form .alpha-hs-form label,
+          #hubspot-newsletter-form .alpha-hs-form .hs-form-field > label,
+          #hubspot-newsletter-form .alpha-hs-form .hs-field-desc,
+          #hubspot-newsletter-form .alpha-hs-form .hs-richtext,
+          #hubspot-newsletter-form .alpha-hs-form .hs-error-msg,
+          #hubspot-newsletter-form .alpha-hs-form .submitted-message,
+          #hubspot-newsletter-form .alpha-hs-form p,
+          #hubspot-newsletter-form .alpha-hs-form span,
+          #hubspot-newsletter-form .alpha-hs-form li {
+            color: #FFFFFF !important;
+          }
+
+          #hubspot-newsletter-form .alpha-hs-form input[type="text"],
+          #hubspot-newsletter-form .alpha-hs-form input[type="email"],
+          #hubspot-newsletter-form .alpha-hs-form input[type="tel"],
+          #hubspot-newsletter-form .alpha-hs-form select,
+          #hubspot-newsletter-form .alpha-hs-form textarea {
+            color: #FFFFFF !important;
+            background-color: #111111 !important;
+            border: 1px solid #C9A84C !important;
+            border-radius: 3px !important;
+            padding: 12px 14px !important;
+            width: 100% !important;
+          }
+
+          #hubspot-newsletter-form .alpha-hs-form input::placeholder,
+          #hubspot-newsletter-form .alpha-hs-form textarea::placeholder {
+            color: #CCCCCC !important;
+            opacity: 1;
+          }
+
+          #hubspot-newsletter-form .alpha-hs-form .hs-button.primary {
+            background: #C9A84C !important;
+            color: #0A0A0A !important;
+            border: 1px solid #C9A84C !important;
+            font-weight: 600 !important;
+            letter-spacing: 0.12em !important;
+            text-transform: uppercase !important;
+            padding: 14px 28px !important;
+            border-radius: 3px !important;
+            cursor: pointer !important;
+          }
+        </style>
+
         <div id="hubspot-newsletter-form" style="max-width: 500px; margin: 0 auto 14px;"></div>
         <script charset="utf-8" type="text/javascript" src="https://js-na2.hsforms.net/forms/embed/v2.js"></script>
         <script>
@@ -1580,7 +1627,8 @@
                 region: "na2",
                 portalId: "246950045",
                 formId: "5b4fb087-7991-4941-b636-ccb17f1f7134",
-                target: "#hubspot-newsletter-form"
+                target: "#hubspot-newsletter-form",
+                cssClass: "alpha-hs-form"
               });
             }
           });
